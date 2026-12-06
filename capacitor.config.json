@@ -1,0 +1,11 @@
+{
+  "appId": "com.mano.tanzimalmal",
+  "appName": "تنظيم المال",
+  "webDir": "www",
+  "backgroundColor": "#07090a",
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css"
+    }
+  }
+}

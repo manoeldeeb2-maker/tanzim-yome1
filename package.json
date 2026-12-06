@@ -1,0 +1,13 @@
+{
+  "name": "tanzim-almal",
+  "private": true,
+  "version": "1.0.0",
+  "description": "تنظيم المال - تتبع الدخل والمصروفات والأهداف",
+  "dependencies": {
+    "@capacitor/android": "^8",
+    "@capacitor/core": "^8"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8"
+  }
+}
